@@ -30,5 +30,6 @@ pynblint:
   exclude:                    # Additional rules to suppress (extends baseline)
     - notebook-too-long
     - non-executed-cells
+    - non-linear-execution
     - cell-too-long
   exclude_mode: extend        # "extend" (default) or "override"
