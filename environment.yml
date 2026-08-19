@@ -3,7 +3,10 @@ channels:
 dependencies:
   - cdsapi
   - numpy
+  - pandas
+  - requests
   - netCDF4
   - xarray
+  - dask
   - matplotlib
   - cartopy
